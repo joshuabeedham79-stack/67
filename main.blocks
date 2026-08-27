@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_gesture_event" id="W8gXqlp6J7SIbrcDhi~C" x="0" y="0"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_number" id="Ghp?)Ma.TrgZV0oNXI5i"><value name="number"><shadow type="math_number" id="HpH-ks9=SNmZ!=pz4riq"><field name="NUM">6</field></shadow></value><next><block type="device_pause" id="TJvcoXf|@X@O~yRyH[Bi"><value name="pause"><shadow type="timePicker" id=":(eeK_:a?O`^!UZzV6cq"><field name="ms">1000</field></shadow></value><next><block type="device_show_number" id="$24n~+6;@zt-N|]9c*Kr"><value name="number"><shadow type="math_number" id="UBu}:WjkzaXT!`5g8go}"><field name="NUM">7</field></shadow></value></block></next></block></next></block></statement></block><block type="device_button_event" id="Fpu]a##IGq/767+nI:y4" x="86" y="336"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_number" id="-Y,%p?w3rl~)v)|,F;IY"><value name="number"><shadow type="math_number" id="D8vgzAbt0#_7IkEv4A?7"><field name="NUM">8</field></shadow></value><next><block type="device_pause" id="5np9-/i+Zn#k+c~5L)#W"><value name="pause"><shadow type="timePicker" id="GAF)rq+(hD6C$yz]2vs?"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id="[?n0W9A_gmj.=2kaCRg}"><field name="LEDS">`
+        # . # # # 
+        # . # . . 
+        # # # # # 
+        . . # . # 
+        # # # . #
+        `</field></block></next></block></next></block></statement></block></xml>
